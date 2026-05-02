@@ -19,7 +19,7 @@ The L293D is a dual H-Bridge motor driver that allows bidirectional control of D
 This demonstrates motor drivers, H-Bridge concept, and digital input/output control.
 
 
-### ** Working Demo**
+### **Working Demo**
 ![Demo](demo.gif)
 
 > **Note**: GIF shows Tinkercad simulation. When the slide switch is toggled, the DC motor changes direction from clockwise to anti-clockwise.
